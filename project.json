@@ -1,0 +1,10 @@
+{
+  "name": "Healthcare Utilization Dashboard",
+  "slug": "healthcare-utilization-dashboard",
+  "category": "Healthcare dashboard",
+  "sample_rows": 100,
+  "data": "synthetic",
+  "python_version": ">=3.10",
+  "input": "data/sample.csv",
+  "output": "data/processed.csv"
+}

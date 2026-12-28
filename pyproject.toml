@@ -1,0 +1,9 @@
+[project]
+name = "healthcare-utilization-dashboard"
+version = "0.2.0"
+requires-python = ">=3.10"
+description = "Healthcare Utilization Dashboard portfolio project using synthetic data"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
